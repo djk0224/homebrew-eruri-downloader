@@ -4,8 +4,8 @@
 class EruriDownloader < Formula
   desc "Native helper and Chrome extension files for Eruri Lecture Downloader"
   homepage "https://github.com/djk0224/eruri"
-  url "https://github.com/djk0224/eruri/releases/download/v0.3.0/eruri-downloader-0.3.0.tar.gz"
-  sha256 "9161355fb8771c9504d9e976abb9e048f00e802678b6be6526fdc24644cbf458"
+  url "https://github.com/djk0224/eruri/releases/download/v0.3.1/eruri-downloader-0.3.1.tar.gz"
+  sha256 "6e9fb5e4a5959bc80c3166df8560dac510d4285fc1aa2cb694c019659a5100a6"
   license "MIT"
 
   depends_on "go" => :build
